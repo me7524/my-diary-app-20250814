@@ -6,10 +6,10 @@ import Button from "./button.jsx";
 const DiaryItem = ({id, emotionId, content, date}) => {
     const navigate = useNavigate();
     const goDetail = () => {
-        navigate(`/detail/${id}`)
+        navigate(`/diary/${id}`)
     }
     const goEdit = () => {
-        navigate(`/edit/`)
+        navigate(`/edit/${id}`)
     }
     return (
         <div className='DiaryItem'>
@@ -24,7 +24,7 @@ const DiaryItem = ({id, emotionId, content, date}) => {
                     {new Date(parseInt(date)).toLocaleDateString()}
                 </div>
                 <div className={'content_wrapper'}>
-                    {content.slice(0, 25)}
+                    {content}
                 </div>
             </div>
 

@@ -18,7 +18,7 @@ const Editor = ({initData, onSubmit}) => {
         if (initData){
             setState({
                 ...initData,
-                data: getFormattedDate(new Date(initData.data)),
+                date: getFormattedDate(new Date(initData.date)),
             })
         }
     },[initData])
