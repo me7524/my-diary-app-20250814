@@ -14,7 +14,6 @@ const useDiary = id => {
         if (matchDiary) {
             setDiary(matchDiary)
         } else {
-            alert('해당 일기가 존재하지 않습니다.')
             navigate('/', {replace: true})
         }
     }, [data, id])
